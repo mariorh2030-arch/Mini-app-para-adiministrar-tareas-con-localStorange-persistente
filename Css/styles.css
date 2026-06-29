@@ -1,0 +1,146 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #000;
+}
+h2{
+    font-size: 1.5rem;
+    text-align: center;
+}
+.contenedor{
+    overflow: auto;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contenedor_form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contenedor_tareas{
+    width: 40rem;
+    height: 30rem;
+    background-color: #4c58be;
+    border-radius: 9px;
+    padding: 1.4rem;
+    box-shadow: 0px 10px 10px 0 #2e065c;
+}
+.contenedor_form
+{
+    flex-direction: column;
+}
+.input_tarea{
+    width: 15rem;
+    padding: 1rem;
+    border: 1px solid #000;
+    box-shadow: 0 10px 10px 0 #0c0720;
+    border-radius: 15px;
+}
+.btn_agregar{
+    width: 10rem;
+    padding: 1rem;
+    margin-top: 18px;
+    border: 1px solid #000;
+    border-radius: 15px;
+    box-shadow: 0 10px 10px 0 #0c0720;
+    background-color: #101861;
+    color: #fff;
+    font-size: 20px;
+}
+.btn_agregar:hover{
+    cursor: pointer;
+    background-color: #070a24;
+}
+.contenedor-principal{
+    
+    display: flex;
+    justify-content: center;
+}
+.contenedor-lista{
+    overflow: auto;
+    position: absolute;
+    margin-top: 1rem;
+    width: 35rem;
+    height: 11rem;
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 0 10px 10px 0 #0c0720;
+    background-color: #fff;
+}
+.contenedor-lista::-webkit-scrollbar {
+    width: 6px;
+}
+.contenedor-lista::-webkit-scrollbar-thumb {
+    background-color: #014d3a;
+    border-radius: 10px;
+}
+.contenedor-lista::-webkit-scrollbar-track {
+    background: transparent;
+}
+#lista-tareas{
+    padding: 0;
+    margin: 0;
+}
+.item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%; 
+    box-sizing: border-box;
+    background-color: #f5c3c3;
+    margin-top: 1rem;
+    border-radius: 9px;
+    padding: 1rem;
+    list-style: none;
+}
+.contenedor-botones{
+    display: flex;
+    gap: 0.5rem;
+    margin-left: auto;
+}
+.item:first-child {
+    margin-top: 0; /* además quita el margen extra del primero */
+}
+
+.item:first-child {
+    border-radius: 9px 9px 9px 9px;
+}
+
+.item:last-child {
+    border-radius: 9px 9px 9px 9px;
+}
+.mostrar{
+    margin-top: 15rem;
+    font-size: 20px;
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+.mostrar.desaparecer
+{
+    opacity: 0;
+    visibility: hidden;
+}
+
+.btn_eliminar, .btn_editar{
+    background-color: transparent;
+    margin-left: auto;
+    font-size: 1.1rem ;
+    border: none;
+} 
+.btn_eliminar:hover{
+    cursor: pointer;
+}
+.btn_editar:hover{
+    cursor: pointer;
+}
+.completada {
+    background-color: #c8f5c3; /* verde suave */
+    text-decoration: line-through;
+    color: #888;
+}
